@@ -1,0 +1,78 @@
+{
+  "audio": {
+    "device": null,
+    "error": null,
+    "format": null,
+    "status": "disconnected"
+  },
+  "input": {
+    "capabilities": {
+      "buttons": [
+        "A",
+        "B",
+        "CAPTURE",
+        "HOME",
+        "L",
+        "LS",
+        "MINUS",
+        "PLUS",
+        "R",
+        "RS",
+        "SELECT",
+        "START",
+        "X",
+        "Y",
+        "ZL",
+        "ZR"
+      ],
+      "dpad": true,
+      "sticks": [
+        "left",
+        "right"
+      ],
+      "touch": {
+        "height": 240,
+        "width": 320
+      }
+    },
+    "error": null,
+    "pending_commands": 0,
+    "state": {
+      "buttons": [],
+      "dpad": "CENTER",
+      "left": [
+        0,
+        0
+      ],
+      "right": [
+        0,
+        0
+      ],
+      "touch": []
+    },
+    "status": "connected",
+    "target": {
+      "device": "mock"
+    }
+  },
+  "instance_id": "b16b6f51c9c14d45bfc960f463a61cc0",
+  "limits": {
+    "history": 10000,
+    "max_captures": 32,
+    "max_commands": 1024,
+    "max_pending_commands": 16384,
+    "max_wait_us": 30000000
+  },
+  "mcp": {
+    "default_max_height": 480,
+    "default_max_width": 640
+  },
+  "recording_errors": {},
+  "version": "1.1.0",
+  "video": {
+    "device": null,
+    "error": null,
+    "format": null,
+    "status": "disconnected"
+  }
+}

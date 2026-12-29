@@ -1,0 +1,11 @@
+﻿id,delay_us,plan,faults,missing,old,flags,exit,notes,extra,pending,neutral,http
+1,600,tap +99 peer abort,,,,idle_stop peer_cancelled,abort,,,0,True,open/status/1 tap/dispatch/1 exit/poll/1 exit/stop/1 exit/poll/2
+2,600,future +499 peer abort,exit/stop/1:before,,,,abort,cleanup:transport release_unconfirmed,residue_2s,0,False,open/status/1 future/dispatch/1 exit/poll/1 exit/cancel/1 exit/stop/1
+3,0,holdB,holdB/act/1:defer,,,idle_stop,transport,release_unconfirmed,later_send residue_2s,0,True,open/status/1 holdB/act/1 exit/stop/1
+4,0,tap +1000 evict peer abort,,,,idle_stop peer_cancelled,abort,probe:history result:history,,0,True,open/status/1 tap/dispatch/1 exit/poll/1 exit/stop/1 exit/poll/2
+5,0,peer press,press/act/1:before,,,idle_stop peer_cancelled,transport,release_unconfirmed,,0,True,open/status/1 press/act/1 exit/stop/1
+6,0,tap +1000 peer abort,exit/poll/1:lost,,,idle_stop peer_cancelled,abort,probe:transport,,0,True,open/status/1 tap/dispatch/1 exit/poll/1 exit/stop/1 exit/poll/2
+7,0,tap done stop,tap/dispatch/1:fail0,,,,ok,,failure_not_reported,0,True,open/status/1 tap/dispatch/1 done/poll/1 stop/stop/1
+8,0,holdB disconnect refresh abort,,,,,abort,restore:refused,device_unknown,0,False,open/status/1 holdB/act/1 refresh/status/1 exit/act/1 exit/stop/1
+9,0,tap +1000 stop,tap/dispatch/1:device0,,,,ok,,failure_not_reported,0,True,open/status/1 tap/dispatch/1 stop/stop/1 stop/poll/1
+10,0,tap +1000 stop,tap/dispatch/1:device1,,,,ok,,failure_not_reported,0,True,open/status/1 tap/dispatch/1 stop/stop/1 stop/poll/1

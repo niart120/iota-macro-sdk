@@ -1,0 +1,14 @@
+name: Check upstream models
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --python 3.12
+      - run: uv run scripts/generate_models.py
+      - name: Compare schema digest and models, ignoring source URL
+        run: git diff --exit-code -I '^# Source:' -- src/iota_macro/_iota/_generated.py

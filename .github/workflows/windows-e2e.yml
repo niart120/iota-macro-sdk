@@ -1,0 +1,35 @@
+name: Windows IOTA mock
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  e2e:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --python 3.12
+      - uses: actions/checkout@v4
+        with:
+          repository: niart120/Project_Iota
+          ref: fd53a832ebe204074d1cfcad776ea1b8bed38e2a
+          path: upstream
+          persist-credentials: false
+      - run: cargo +stable build --locked --bin iota
+        working-directory: upstream
+      - name: Test the wheel against a private mock instance
+        shell: pwsh
+        run: |
+          $env:IOTA_EXE = (Resolve-Path upstream/target/debug/iota.exe).Path
+          uv build --wheel
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $wheel = (Get-ChildItem dist/*.whl).FullName
+          uv run --isolated --no-project --python 3.12 --with $wheel --with pytest python -m pytest tests/e2e -v --capture=tee-sys -o junit_logging=system-out --junitxml=windows-e2e.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-e2e-results
+          path: windows-e2e.xml

@@ -1,0 +1,197 @@
+{
+  "calls": {
+    "act": 2313,
+    "cancel": 420,
+    "dispatch": 3001,
+    "observe": 131,
+    "poll": 2131,
+    "status": 6927,
+    "stop": 2034
+  },
+  "cases": 4581,
+  "checks": {
+    "auto_replay": 821,
+    "early_tail": 543,
+    "foreign_restore": 626,
+    "foreign_stop": 1302,
+    "idle_stop": 1302,
+    "late_success": 718,
+    "lost_result": 28,
+    "masked": 2524,
+    "open_client": 4396,
+    "overlap": 88,
+    "peer_cancelled": 280,
+    "residue_no_note": 2484,
+    "restore_after_stop": 42,
+    "rethrow": 33,
+    "silent_pad": 1562,
+    "silent_queue": 1562,
+    "stale_handle": 28,
+    "stale_merge": 451,
+    "unsafe_retry": 16
+  },
+  "examples": {
+    "early_tail": {
+      "faults": {},
+      "id": 1662,
+      "plan": "restart tap +200 refresh"
+    },
+    "foreign_restore": {
+      "faults": {},
+      "id": 6,
+      "plan": "holdB restart"
+    },
+    "foreign_stop": {
+      "faults": {
+        "4": "restart"
+      },
+      "id": 3717,
+      "plan": "tap abort"
+    },
+    "idle_stop": {
+      "faults": {},
+      "id": 172,
+      "plan": "tap +100 abort"
+    },
+    "lost_result": {
+      "faults": {
+        "2": "restart"
+      },
+      "id": 2834,
+      "plan": "tap wait refresh verify"
+    },
+    "masked": {
+      "faults": {
+        "3": "interrupt"
+      },
+      "id": 2562,
+      "plan": "holdB tap"
+    },
+    "overlap": {
+      "faults": {},
+      "id": 1644,
+      "plan": "restart tap refresh press?"
+    },
+    "peer_cancelled": {
+      "faults": {},
+      "id": 173,
+      "plan": "tap +100 peer abort"
+    },
+    "residue_no_note": {
+      "faults": {},
+      "id": 1636,
+      "plan": "restart tap abort"
+    },
+    "rethrow": {
+      "faults": {
+        "2": "fail0"
+      },
+      "id": 4148,
+      "plan": "tap wait10?"
+    },
+    "silent_pad": {
+      "faults": {},
+      "id": 1620,
+      "plan": "restart holdB refresh"
+    },
+    "silent_queue": {
+      "faults": {},
+      "id": 1638,
+      "plan": "restart tap refresh"
+    },
+    "stale_merge": {
+      "faults": {},
+      "id": 1501,
+      "plan": "holdB restart press?"
+    }
+  },
+  "flagged": 715,
+  "groups": {
+    "caught": 22,
+    "change": 116,
+    "confirmed": 8,
+    "double": 1269,
+    "history": 27,
+    "holds": 100,
+    "mixed": 24,
+    "new_first": 63,
+    "old_id": 27,
+    "recover": 16,
+    "seeds": 27,
+    "single": 1005,
+    "terminal": 56,
+    "times": 1400,
+    "words": 421
+  },
+  "hits": {
+    "early_tail": 6,
+    "foreign_restore": 50,
+    "foreign_stop": 211,
+    "idle_stop": 383,
+    "lost_result": 6,
+    "masked": 41,
+    "overlap": 6,
+    "peer_cancelled": 34,
+    "residue_no_note": 15,
+    "rethrow": 5,
+    "silent_pad": 9,
+    "silent_queue": 6,
+    "stale_merge": 19
+  },
+  "injections": {
+    "act/accepted": 44,
+    "act/before": 199,
+    "act/broken": 31,
+    "act/cancel0": 34,
+    "act/cancel1": 12,
+    "act/fail0": 34,
+    "act/fail1": 12,
+    "act/interrupt": 205,
+    "act/lost": 205,
+    "act/offline": 28,
+    "act/reject": 28,
+    "act/restart": 34,
+    "cancel/before": 21,
+    "cancel/broken": 3,
+    "cancel/interrupt": 21,
+    "cancel/lost": 21,
+    "cancel/offline": 3,
+    "cancel/restart": 3,
+    "dispatch/before": 156,
+    "dispatch/broken": 24,
+    "dispatch/cancel0": 30,
+    "dispatch/cancel1": 30,
+    "dispatch/fail0": 30,
+    "dispatch/fail1": 30,
+    "dispatch/interrupt": 156,
+    "dispatch/lost": 156,
+    "dispatch/offline": 22,
+    "dispatch/reject": 22,
+    "dispatch/restart": 22,
+    "observe/before": 8,
+    "observe/broken": 2,
+    "observe/interrupt": 8,
+    "observe/lost": 8,
+    "observe/offline": 2,
+    "observe/restart": 2,
+    "poll/before": 100,
+    "poll/broken": 19,
+    "poll/interrupt": 103,
+    "poll/late": 19,
+    "poll/lost": 103,
+    "poll/offline": 19,
+    "poll/restart": 22,
+    "status/before": 49,
+    "status/broken": 43,
+    "status/interrupt": 256,
+    "status/lost": 256,
+    "status/offline": 43,
+    "status/restart": 250,
+    "stop/before": 18,
+    "stop/broken": 18,
+    "stop/interrupt": 225,
+    "stop/lost": 225,
+    "stop/offline": 12,
+    "stop/restart": 219
+  }
+}

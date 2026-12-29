@@ -1,0 +1,31 @@
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "iota-macro"
+version = "0.1.0"
+description = "Typed Python controller macros and frame capture for Project IOTA"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27,<1", "numpy>=1.26", "pydantic>=2.10,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff", "ty", "datamodel-code-generator[http]>=0.33"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["_generated.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit","tests/integration"]
+
+[tool.ty.src]
+# Generated oneOf/allOf overrides are checked through wire contract tests.
+exclude = ["src/iota_macro/_iota/_generated.py"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["iota_macro.time.ms"]

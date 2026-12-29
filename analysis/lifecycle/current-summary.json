@@ -1,0 +1,418 @@
+{
+  "A": {
+    "checks": {
+      "auto_replay": 517,
+      "early_tail": 516,
+      "foreign_restore": 453,
+      "foreign_stop": 917,
+      "idle_stop": 917,
+      "late_success": 700,
+      "lost_result": 21,
+      "masked": 2173,
+      "open_client": 3894,
+      "overlap": 82,
+      "peer_cancelled": 280,
+      "residue_no_note": 2119,
+      "restore_after_stop": 39,
+      "rethrow": 33,
+      "silent_pad": 1454,
+      "silent_queue": 1454,
+      "stale_handle": 25,
+      "stale_merge": 286,
+      "unsafe_retry": 16
+    },
+    "depth": {
+      "0": 2205,
+      "1": 1112,
+      "2": 762
+    },
+    "exits": {
+      "InputBusyError": 20,
+      "InputExecutionError": 75,
+      "InputReleaseError": 134,
+      "InputUnavailableError": 55,
+      "IotaError": 197,
+      "KeyboardInterrupt": 347,
+      "NotSent": 386,
+      "ObservationError": 85,
+      "RuntimeError": 5,
+      "TransportError": 457,
+      "ValueError": 864,
+      "ok": 1454
+    },
+    "families": {
+      "caught": 22,
+      "change": 116,
+      "confirmed": 8,
+      "double": 762,
+      "history": 27,
+      "holds": 100,
+      "mixed": 24,
+      "new_first": 63,
+      "old_id": 27,
+      "recover": 16,
+      "seeds": 27,
+      "single": 1006,
+      "terminal": 60,
+      "times": 1400,
+      "words": 421
+    },
+    "flags": {
+      "idle_stop": 210
+    },
+    "idle": {
+      "history": 6,
+      "unknown_progress": 114,
+      "unknown_submission": 90
+    },
+    "injected": {
+      "act/act": 62,
+      "cancel/cancel": 60,
+      "close/poll": 7,
+      "exit/act": 201,
+      "exit/cancel": 60,
+      "exit/poll": 428,
+      "exit/stop": 456,
+      "future/dispatch": 72,
+      "holdA/act": 72,
+      "holdB/act": 124,
+      "observe/observe": 30,
+      "open/status": 222,
+      "poll/poll": 100,
+      "press/act": 104,
+      "refresh/status": 30,
+      "set/act": 18,
+      "stop/poll": 21,
+      "stop/stop": 72,
+      "tap/dispatch": 342,
+      "wait/poll": 132,
+      "wait10/poll": 23
+    },
+    "paths": {
+      "act": 1664,
+      "cancel": 578,
+      "dispatch": 2775,
+      "observe": 111,
+      "poll": 3126,
+      "status": 4309,
+      "stop": 1828
+    },
+    "residue": {
+      "InputBusyError": 1,
+      "InputReleaseError": 77,
+      "InputUnavailableError": 10,
+      "KeyboardInterrupt": 4,
+      "NotSent": 16,
+      "ObservationError": 7,
+      "ValueError": 7
+    },
+    "totals": {
+      "cases": 4079,
+      "flagged": 210,
+      "missing": 0,
+      "other": 0
+    }
+  },
+  "D": {
+    "checks": {
+      "auto_replay": 888,
+      "early_tail": 30,
+      "foreign_restore": 918,
+      "foreign_stop": 1645,
+      "idle_stop": 1645,
+      "late_success": 229,
+      "lost_result": 9,
+      "masked": 2964,
+      "open_client": 3499,
+      "residue_no_note": 2958,
+      "restore_after_stop": 18,
+      "rethrow": 3,
+      "silent_pad": 95,
+      "silent_queue": 95,
+      "stale_handle": 1,
+      "stale_merge": 612
+    },
+    "depth": {
+      "1": 1236,
+      "2": 2448
+    },
+    "exits": {
+      "InputBusyError": 53,
+      "InputExecutionError": 243,
+      "InputReleaseError": 28,
+      "InputUnavailableError": 89,
+      "InvalidInstance": 146,
+      "IotaError": 99,
+      "KeyboardInterrupt": 424,
+      "NotSent": 722,
+      "ObservationError": 122,
+      "RuntimeError": 7,
+      "TransportError": 1061,
+      "ValueError": 595,
+      "ok": 95
+    },
+    "families": {
+      "double": 2448,
+      "single": 1236
+    },
+    "flags": {
+      "idle_stop": 534
+    },
+    "idle": {
+      "deferred": 102,
+      "unknown_progress": 266,
+      "unknown_submission": 166
+    },
+    "injected": {
+      "act/act": 106,
+      "cancel/cancel": 120,
+      "close/poll": 85,
+      "close/stop": 12,
+      "exit/act": 648,
+      "exit/cancel": 156,
+      "exit/poll": 996,
+      "exit/stop": 1440,
+      "future/dispatch": 184,
+      "holdA/act": 208,
+      "holdB/act": 224,
+      "observe/observe": 56,
+      "open/status": 306,
+      "poll/poll": 204,
+      "press/act": 196,
+      "refresh/status": 52,
+      "set/act": 52,
+      "stop/poll": 27,
+      "stop/stop": 64,
+      "tap/dispatch": 692,
+      "wait/poll": 246,
+      "wait10/poll": 58
+    },
+    "paths": {
+      "act": 3246,
+      "cancel": 351,
+      "dispatch": 2236,
+      "observe": 162,
+      "poll": 3060,
+      "status": 3878,
+      "stop": 2732
+    },
+    "residue": {
+      "InputBusyError": 8,
+      "InputExecutionError": 29,
+      "InputReleaseError": 17,
+      "InputUnavailableError": 4,
+      "InvalidInstance": 34,
+      "KeyboardInterrupt": 17,
+      "NotSent": 80,
+      "ObservationError": 25,
+      "TransportError": 100,
+      "ValueError": 31
+    },
+    "totals": {
+      "cases": 3684,
+      "flagged": 534,
+      "missing": 0,
+      "other": 0
+    }
+  },
+  "cleanup": {
+    "checks": {
+      "auto_replay": 675,
+      "early_tail": 257,
+      "foreign_restore": 2460,
+      "foreign_stop": 16701,
+      "idle_stop": 16701,
+      "late_success": 8931,
+      "masked": 21109,
+      "open_client": 26734,
+      "overlap": 3560,
+      "peer_cancelled": 7362,
+      "residue_no_note": 20632,
+      "silent_pad": 259,
+      "silent_queue": 259,
+      "stale_merge": 1092
+    },
+    "depth": {
+      "1": 7538,
+      "2": 19196
+    },
+    "exits": {
+      "InputBusyError": 44,
+      "InputExecutionError": 190,
+      "InputReleaseError": 2,
+      "InputUnavailableError": 215,
+      "InvalidInstance": 560,
+      "IotaError": 766,
+      "KeyboardInterrupt": 1795,
+      "NotSent": 2806,
+      "ObservationError": 941,
+      "TransportError": 3029,
+      "ValueError": 16127,
+      "ok": 259
+    },
+    "families": {
+      "double": 19196,
+      "single": 7538
+    },
+    "flags": {
+      "idle_stop": 8578,
+      "peer_cancelled": 2248
+    },
+    "idle": {
+      "history": 588,
+      "unknown_progress": 7693,
+      "unknown_submission": 297
+    },
+    "injected": {
+      "close/act": 360,
+      "close/cancel": 220,
+      "close/poll": 5331,
+      "close/stop": 392,
+      "exit/act": 1924,
+      "exit/cancel": 5108,
+      "exit/poll": 24415,
+      "exit/stop": 8180
+    },
+    "paths": {
+      "act": 6700,
+      "cancel": 5911,
+      "dispatch": 24274,
+      "observe": 941,
+      "poll": 55443,
+      "status": 28862,
+      "stop": 21794
+    },
+    "residue": {
+      "InputBusyError": 5,
+      "InputExecutionError": 38,
+      "InputReleaseError": 2,
+      "InputUnavailableError": 89,
+      "InvalidInstance": 10,
+      "KeyboardInterrupt": 79,
+      "NotSent": 54,
+      "ObservationError": 128,
+      "TransportError": 46,
+      "ValueError": 154
+    },
+    "totals": {
+      "cases": 26734,
+      "flagged": 8578,
+      "missing": 0,
+      "other": 0
+    }
+  },
+  "unique": {
+    "checks": {
+      "auto_replay": 1445,
+      "early_tail": 769,
+      "foreign_restore": 3105,
+      "foreign_stop": 17970,
+      "idle_stop": 17970,
+      "late_success": 9703,
+      "lost_result": 21,
+      "masked": 24385,
+      "open_client": 31743,
+      "overlap": 3642,
+      "peer_cancelled": 7642,
+      "residue_no_note": 23850,
+      "restore_after_stop": 43,
+      "rethrow": 33,
+      "silent_pad": 1709,
+      "silent_queue": 1709,
+      "stale_handle": 25,
+      "stale_merge": 1392,
+      "unsafe_retry": 16
+    },
+    "depth": {
+      "0": 2205,
+      "1": 8663,
+      "2": 21060
+    },
+    "exits": {
+      "InputBusyError": 54,
+      "InputExecutionError": 393,
+      "InputReleaseError": 146,
+      "InputUnavailableError": 294,
+      "InvalidInstance": 690,
+      "IotaError": 978,
+      "KeyboardInterrupt": 2199,
+      "NotSent": 3456,
+      "ObservationError": 1018,
+      "RuntimeError": 7,
+      "TransportError": 3990,
+      "ValueError": 16994,
+      "ok": 1709
+    },
+    "families": {
+      "A": 2307,
+      "A+D": 1382,
+      "A+D+cleanup": 390,
+      "D": 1505,
+      "D+cleanup": 407,
+      "cleanup": 25937
+    },
+    "flags": {
+      "idle_stop": 8942,
+      "peer_cancelled": 2248
+    },
+    "idle": {
+      "deferred": 102,
+      "history": 594,
+      "unknown_progress": 7837,
+      "unknown_submission": 409
+    },
+    "injected": {
+      "act/act": 123,
+      "cancel/cancel": 120,
+      "close/act": 360,
+      "close/cancel": 220,
+      "close/poll": 5363,
+      "close/stop": 400,
+      "exit/act": 2176,
+      "exit/cancel": 5176,
+      "exit/poll": 24975,
+      "exit/stop": 9216,
+      "future/dispatch": 188,
+      "holdA/act": 208,
+      "holdB/act": 228,
+      "observe/observe": 56,
+      "open/status": 306,
+      "poll/poll": 204,
+      "press/act": 213,
+      "refresh/status": 52,
+      "set/act": 52,
+      "stop/poll": 27,
+      "stop/stop": 88,
+      "tap/dispatch": 728,
+      "wait/poll": 246,
+      "wait10/poll": 58
+    },
+    "paths": {
+      "act": 9047,
+      "cancel": 6577,
+      "dispatch": 27822,
+      "observe": 1058,
+      "poll": 59450,
+      "status": 34307,
+      "stop": 24549
+    },
+    "residue": {
+      "InputBusyError": 8,
+      "InputExecutionError": 59,
+      "InputReleaseError": 81,
+      "InputUnavailableError": 99,
+      "InvalidInstance": 42,
+      "KeyboardInterrupt": 99,
+      "NotSent": 126,
+      "ObservationError": 139,
+      "TransportError": 140,
+      "ValueError": 171
+    },
+    "totals": {
+      "cases": 31928,
+      "flagged": 8942,
+      "missing": 0,
+      "other": 0
+    }
+  }
+}

@@ -1,0 +1,281 @@
+﻿id,plan,sdk_cache,pending,neutral,baseline_stop,P1,P1_residue_if_stop_not_delivered,P2,P2_residue_if_stop_not_delivered,P3,P3_residue_if_stop_not_delivered,P4,P4_residue
+103,tap +0 peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+108,tap +0 poll peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+113,tap +0 cancel peer abort,cancelled,0,0,1,stop,1,stop,1,stop,1,-,1
+118,tap +0 wait0? peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+123,tap +0 wait10? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+128,tap +0 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+133,tap +0 press? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+138,tap +99 peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+143,tap +99 poll peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+148,tap +99 cancel peer abort,cancelled,0,0,1,stop,1,stop,1,stop,1,-,1
+153,tap +99 wait0? peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+158,tap +99 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+163,tap +99 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+168,tap +99 press? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+173,tap +100 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+178,tap +100 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+183,tap +100 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+188,tap +100 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+193,tap +100 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+198,tap +100 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+203,tap +100 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+208,tap +101 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+213,tap +101 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+218,tap +101 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+223,tap +101 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+228,tap +101 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+233,tap +101 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+238,tap +101 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+243,tap +499 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+248,tap +499 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+253,tap +499 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+258,tap +499 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+263,tap +499 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+268,tap +499 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+273,tap +499 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+278,tap +500 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+283,tap +500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+288,tap +500 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+293,tap +500 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+298,tap +500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+303,tap +500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+308,tap +500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+313,tap +600 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+318,tap +600 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+323,tap +600 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+328,tap +600 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+333,tap +600 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+338,tap +600 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+343,tap +600 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+348,tap +999 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+353,tap +999 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+358,tap +999 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+363,tap +999 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+368,tap +999 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+373,tap +999 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+378,tap +999 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+383,tap +1000 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+388,tap +1000 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+393,tap +1000 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+398,tap +1000 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+403,tap +1000 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+408,tap +1000 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+413,tap +1000 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+418,tap +1500 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+423,tap +1500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+428,tap +1500 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+433,tap +1500 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+438,tap +1500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+443,tap +1500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+448,tap +1500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+453,future +0 peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+458,future +0 poll peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+463,future +0 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+468,future +0 wait0? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+473,future +0 wait10? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+478,future +0 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+483,future +0 press? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+488,future +99 peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+493,future +99 poll peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+498,future +99 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+503,future +99 wait0? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+508,future +99 wait10? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+513,future +99 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+518,future +99 press? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+523,future +100 peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+528,future +100 poll peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+533,future +100 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+538,future +100 wait0? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+543,future +100 wait10? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+548,future +100 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+553,future +100 press? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+558,future +101 peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+563,future +101 poll peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+568,future +101 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+573,future +101 wait0? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+578,future +101 wait10? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+583,future +101 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+588,future +101 press? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+593,future +499 peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+598,future +499 poll peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+603,future +499 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+608,future +499 wait0? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+613,future +499 wait10? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+618,future +499 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+623,future +499 press? peer abort,pending,2,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+628,future +500 peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+633,future +500 poll peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+638,future +500 cancel peer abort,cancelled,0,0,1,stop,1,stop,1,stop,1,-,1
+643,future +500 wait0? peer abort,pending,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+648,future +500 wait10? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+653,future +500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+658,future +500 press? peer abort,running,1,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+663,future +600 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+668,future +600 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+673,future +600 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+678,future +600 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+683,future +600 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+688,future +600 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+693,future +600 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+698,future +999 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+703,future +999 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+708,future +999 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+713,future +999 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+718,future +999 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+723,future +999 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+728,future +999 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+733,future +1000 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+738,future +1000 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+743,future +1000 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+748,future +1000 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+753,future +1000 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+758,future +1000 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+763,future +1000 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+768,future +1500 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+773,future +1500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+778,future +1500 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+783,future +1500 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+788,future +1500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+793,future +1500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+798,future +1500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+803,local +0 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+808,local +0 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+813,local +0 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+818,local +0 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+823,local +0 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+828,local +0 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+833,local +0 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+838,local +99 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+843,local +99 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+848,local +99 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+853,local +99 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+858,local +99 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+863,local +99 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+868,local +99 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+873,local +100 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+878,local +100 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+883,local +100 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+888,local +100 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+893,local +100 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+898,local +100 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+903,local +100 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+908,local +101 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+913,local +101 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+918,local +101 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+923,local +101 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+928,local +101 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+933,local +101 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+938,local +101 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+943,local +499 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+948,local +499 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+953,local +499 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+958,local +499 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+963,local +499 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+968,local +499 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+973,local +499 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+978,local +500 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+983,local +500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+988,local +500 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+993,local +500 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+998,local +500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1003,local +500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1008,local +500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1013,local +600 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1018,local +600 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1023,local +600 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+1028,local +600 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1033,local +600 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1038,local +600 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1043,local +600 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1048,local +999 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1053,local +999 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1058,local +999 cancel peer abort,cancelled,0,1,0,-,0,-,0,-,0,-,0
+1063,local +999 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1068,local +999 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1073,local +999 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1078,local +999 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1083,local +1000 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1088,local +1000 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1093,local +1000 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1098,local +1000 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1103,local +1000 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1108,local +1000 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1113,local +1000 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1118,local +1500 peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1123,local +1500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1128,local +1500 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1133,local +1500 wait0? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1138,local +1500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1143,local +1500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1148,local +1500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1153,center +0 peer abort,pending,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1158,center +0 poll peer abort,running,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1163,center +0 cancel peer abort,cancelled,0,0,1,stop,1,stop,1,stop,1,-,1
+1168,center +0 wait0? peer abort,pending,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1173,center +0 wait10? peer abort,running,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1178,center +0 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1183,center +0 press? peer abort,running,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1188,center +99 peer abort,pending,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1193,center +99 poll peer abort,running,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1198,center +99 cancel peer abort,cancelled,0,0,1,stop,1,stop,1,stop,1,-,1
+1203,center +99 wait0? peer abort,pending,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1208,center +99 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1213,center +99 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1218,center +99 press? peer abort,running,2,0,1,poll stop,0,poll stop,0,cancel stop,1,cancel,1
+1223,center +100 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1228,center +100 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1233,center +100 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1238,center +100 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1243,center +100 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1248,center +100 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1253,center +100 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1258,center +101 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1263,center +101 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1268,center +101 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1273,center +101 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1278,center +101 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1283,center +101 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1288,center +101 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1293,center +499 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1298,center +499 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1303,center +499 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1308,center +499 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1313,center +499 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1318,center +499 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1323,center +499 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1328,center +500 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1333,center +500 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1338,center +500 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1343,center +500 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1348,center +500 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1353,center +500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1358,center +500 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1363,center +600 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1368,center +600 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1373,center +600 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1378,center +600 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1383,center +600 wait10? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1388,center +600 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1393,center +600 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1398,center +999 peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1403,center +999 poll peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1408,center +999 cancel peer abort,cancelled,0,1,1,-,0,-,0,-,0,-,0
+1413,center +999 wait0? peer abort,pending,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1418,center +999 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1423,center +999 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1428,center +999 press? peer abort,running,1,1,1,poll stop,0,poll cancel,0,cancel,0,cancel,0
+1433,center +1000 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+1438,center +1000 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1443,center +1000 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1448,center +1000 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+1453,center +1000 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1458,center +1000 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1463,center +1000 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1468,center +1500 peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+1473,center +1500 poll peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1478,center +1500 cancel peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1483,center +1500 wait0? peer abort,pending,0,1,1,poll,0,poll,0,cancel,0,cancel,0
+1488,center +1500 wait10? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1493,center +1500 wait peer abort,completed,0,1,0,-,0,-,0,-,0,-,0
+1498,center +1500 press? peer abort,completed,0,1,0,-,0,-,0,-,0,-,0

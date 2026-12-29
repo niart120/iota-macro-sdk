@@ -1,0 +1,451 @@
+{
+  "additional": {
+    "applied_stop": 1747,
+    "checks": {
+      "auto_replay": 1210,
+      "early_tail": 30,
+      "foreign_restore": 890,
+      "foreign_stop": 2942,
+      "idle_stop": 2942,
+      "late_success": 229,
+      "lost_result": 9,
+      "masked": 3385,
+      "open_client": 3743,
+      "residue_no_note": 3379,
+      "restore_after_stop": 18,
+      "rethrow": 3,
+      "silent_pad": 101,
+      "silent_queue": 101,
+      "stale_handle": 1,
+      "stale_merge": 612
+    },
+    "count": 3928,
+    "exits": {
+      "abort": 595,
+      "busy": 53,
+      "execution": 241,
+      "expired": 11,
+      "interrupt": 421,
+      "mismatch": 96,
+      "ok": 101,
+      "protocol": 140,
+      "refused": 201,
+      "release": 32,
+      "transport": 2037
+    },
+    "extra": {
+      "failure_not_reported": 2,
+      "later_send": 504,
+      "residue_2s": 331
+    },
+    "flagged": 622,
+    "hits": {
+      "idle_stop": 622
+    }
+  },
+  "all_schedules": {
+    "applied_stop": 1274,
+    "checks": {
+      "auto_replay": 821,
+      "early_tail": 648,
+      "foreign_restore": 603,
+      "foreign_stop": 1521,
+      "idle_stop": 1521,
+      "late_success": 715,
+      "lost_result": 21,
+      "masked": 2805,
+      "open_client": 4396,
+      "overlap": 82,
+      "peer_cancelled": 280,
+      "residue_no_note": 2751,
+      "restore_after_stop": 39,
+      "rethrow": 33,
+      "silent_pad": 1455,
+      "silent_queue": 1455,
+      "stale_handle": 25,
+      "stale_merge": 400,
+      "unsafe_retry": 16
+    },
+    "count": 4581,
+    "exits": {
+      "abort": 769,
+      "busy": 29,
+      "ctrl_c": 20,
+      "execution": 73,
+      "expired": 7,
+      "history": 3,
+      "interrupt": 492,
+      "mismatch": 191,
+      "ok": 1455,
+      "refused": 156,
+      "release": 139,
+      "transport": 1247
+    },
+    "extra": {
+      "device_unknown": 27,
+      "failure_not_reported": 2,
+      "later_send": 30,
+      "residue_2s": 95
+    },
+    "flagged": 346,
+    "hits": {
+      "idle_stop": 346
+    }
+  },
+  "by_flag": {
+    "auto_replay": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    },
+    "early_tail": {
+      "full": 6,
+      "missing": 0,
+      "new": 0,
+      "old": 6,
+      "persists": 0
+    },
+    "foreign_restore": {
+      "full": 50,
+      "missing": 0,
+      "new": 0,
+      "old": 50,
+      "persists": 0
+    },
+    "foreign_stop": {
+      "full": 174,
+      "missing": 37,
+      "new": 0,
+      "old": 211,
+      "persists": 0
+    },
+    "idle_stop": {
+      "full": 320,
+      "missing": 63,
+      "new": 0,
+      "old": 383,
+      "persists": 184
+    },
+    "late_success": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    },
+    "lost_result": {
+      "full": 6,
+      "missing": 0,
+      "new": 0,
+      "old": 6,
+      "persists": 0
+    },
+    "masked": {
+      "full": 26,
+      "missing": 15,
+      "new": 0,
+      "old": 41,
+      "persists": 0
+    },
+    "open_client": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    },
+    "overlap": {
+      "full": 6,
+      "missing": 0,
+      "new": 0,
+      "old": 6,
+      "persists": 0
+    },
+    "peer_cancelled": {
+      "full": 34,
+      "missing": 0,
+      "new": 0,
+      "old": 34,
+      "persists": 0
+    },
+    "residue_no_note": {
+      "full": 15,
+      "missing": 0,
+      "new": 0,
+      "old": 15,
+      "persists": 0
+    },
+    "restore_after_stop": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    },
+    "rethrow": {
+      "full": 5,
+      "missing": 0,
+      "new": 0,
+      "old": 5,
+      "persists": 0
+    },
+    "silent_pad": {
+      "full": 9,
+      "missing": 0,
+      "new": 0,
+      "old": 9,
+      "persists": 0
+    },
+    "silent_queue": {
+      "full": 6,
+      "missing": 0,
+      "new": 0,
+      "old": 6,
+      "persists": 0
+    },
+    "stale_handle": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    },
+    "stale_merge": {
+      "full": 19,
+      "missing": 0,
+      "new": 0,
+      "old": 19,
+      "persists": 0
+    },
+    "unsafe_retry": {
+      "full": 0,
+      "missing": 0,
+      "new": 0,
+      "old": 0,
+      "persists": 0
+    }
+  },
+  "experiments": {
+    "idle_causes": {
+      "eviction": 6,
+      "not_sent": 102,
+      "restore": 48,
+      "sync": 28
+    },
+    "negative_controls": {
+      "141": "early_tail",
+      "173": "peer_cancelled",
+      "1736": "stale_merge",
+      "32": "foreign_restore",
+      "3380": "masked",
+      "3717": "foreign_stop"
+    },
+    "peer_delay_us": {
+      "0": {
+        "idle": 0,
+        "stop": 29,
+        "stuck": 5
+      },
+      "1": {
+        "idle": 0,
+        "stop": 29,
+        "stuck": 5
+      },
+      "1000": {
+        "idle": 0,
+        "stop": 25,
+        "stuck": 5
+      },
+      "10000": {
+        "idle": 0,
+        "stop": 25,
+        "stuck": 5
+      },
+      "499": {
+        "idle": 0,
+        "stop": 29,
+        "stuck": 5
+      },
+      "500": {
+        "idle": 4,
+        "stop": 33,
+        "stuck": 9
+      },
+      "600": {
+        "idle": 4,
+        "stop": 33,
+        "stuck": 9
+      },
+      "999": {
+        "idle": 4,
+        "stop": 33,
+        "stuck": 9
+      }
+    },
+    "proven_unsent_variant": {
+      "applied_stop": 626,
+      "checks": {
+        "auto_replay": 503,
+        "early_tail": 648,
+        "foreign_restore": 453,
+        "foreign_stop": 832,
+        "idle_stop": 832,
+        "late_success": 667,
+        "lost_result": 21,
+        "masked": 2124,
+        "open_client": 3631,
+        "overlap": 82,
+        "peer_cancelled": 280,
+        "residue_no_note": 2070,
+        "restore_after_stop": 39,
+        "rethrow": 33,
+        "silent_pad": 1460,
+        "silent_queue": 1460,
+        "stale_handle": 25,
+        "stale_merge": 286,
+        "unsafe_retry": 16
+      },
+      "count": 3816,
+      "exits": {
+        "abort": 709,
+        "busy": 20,
+        "ctrl_c": 20,
+        "execution": 73,
+        "expired": 7,
+        "history": 3,
+        "interrupt": 264,
+        "mismatch": 191,
+        "not_sent": 180,
+        "ok": 1460,
+        "refused": 138,
+        "release": 134,
+        "transport": 617
+      },
+      "extra": {
+        "device_unknown": 27,
+        "failure_not_reported": 2,
+        "later_send": 30,
+        "residue_2s": 95
+      },
+      "flagged": 82,
+      "hits": {
+        "idle_stop": 82
+      }
+    },
+    "proven_unsent_variant_missing_second": 123,
+    "retained_notice_variant": {
+      "applied_stop": 749,
+      "checks": {
+        "auto_replay": 503,
+        "early_tail": 648,
+        "foreign_restore": 453,
+        "foreign_stop": 996,
+        "idle_stop": 996,
+        "late_success": 667,
+        "lost_result": 21,
+        "masked": 2124,
+        "open_client": 3631,
+        "overlap": 82,
+        "peer_cancelled": 280,
+        "residue_no_note": 2070,
+        "restore_after_stop": 39,
+        "rethrow": 33,
+        "silent_pad": 1453,
+        "silent_queue": 1453,
+        "stale_handle": 25,
+        "stale_merge": 286,
+        "unsafe_retry": 16
+      },
+      "count": 3816,
+      "exits": {
+        "abort": 709,
+        "busy": 20,
+        "ctrl_c": 20,
+        "execution": 75,
+        "expired": 7,
+        "history": 3,
+        "interrupt": 264,
+        "mismatch": 191,
+        "ok": 1453,
+        "refused": 138,
+        "release": 139,
+        "transport": 797
+      },
+      "extra": {
+        "device_unknown": 27,
+        "later_send": 30,
+        "residue_2s": 95
+      },
+      "flagged": 184,
+      "hits": {
+        "idle_stop": 184
+      }
+    },
+    "unreported": [
+      3907,
+      3909
+    ]
+  },
+  "injected": {
+    "applied_stop": 749,
+    "checks": {
+      "auto_replay": 503,
+      "early_tail": 648,
+      "foreign_restore": 453,
+      "foreign_stop": 996,
+      "idle_stop": 996,
+      "late_success": 667,
+      "lost_result": 21,
+      "masked": 2124,
+      "open_client": 3631,
+      "overlap": 82,
+      "peer_cancelled": 280,
+      "residue_no_note": 2070,
+      "restore_after_stop": 39,
+      "rethrow": 33,
+      "silent_pad": 1455,
+      "silent_queue": 1455,
+      "stale_handle": 25,
+      "stale_merge": 286,
+      "unsafe_retry": 16
+    },
+    "count": 3816,
+    "exits": {
+      "abort": 709,
+      "busy": 20,
+      "ctrl_c": 20,
+      "execution": 73,
+      "expired": 7,
+      "history": 3,
+      "interrupt": 264,
+      "mismatch": 191,
+      "ok": 1455,
+      "refused": 138,
+      "release": 139,
+      "transport": 797
+    },
+    "extra": {
+      "device_unknown": 27,
+      "failure_not_reported": 2,
+      "later_send": 30,
+      "residue_2s": 95
+    },
+    "flagged": 184,
+    "hits": {
+      "idle_stop": 184
+    }
+  },
+  "missing": {
+    "exit/status/1": 645,
+    "exit/stop/1": 120
+  },
+  "newly_flagged": [],
+  "old_flagged": {
+    "full_clear": 416,
+    "full_flagged": 184,
+    "missing_clear": 106,
+    "missing_flagged": 9
+  }
+}

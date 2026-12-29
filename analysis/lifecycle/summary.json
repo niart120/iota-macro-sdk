@@ -1,0 +1,146 @@
+{
+  "additional": {
+    "cases": 3928,
+    "checks": {
+      "auto_replay": 860,
+      "early_tail": 30,
+      "foreign_restore": 862,
+      "foreign_stop": 1624,
+      "idle_stop": 1624,
+      "late_success": 229,
+      "lost_result": 9,
+      "masked": 2908,
+      "open_client": 3443,
+      "residue_no_note": 2902,
+      "restore_after_stop": 18,
+      "rethrow": 3,
+      "silent_pad": 95,
+      "silent_queue": 95,
+      "stale_handle": 1,
+      "stale_merge": 612
+    },
+    "comparable": 3628,
+    "exits": {
+      "InputBusyError": 53,
+      "InputExecutionError": 243,
+      "InputReleaseError": 28,
+      "InputUnavailableError": 89,
+      "InvalidInstance": 146,
+      "IotaError": 99,
+      "KeyboardInterrupt": 424,
+      "NotSent": 666,
+      "ObservationError": 122,
+      "RuntimeError": 7,
+      "TransportError": 1061,
+      "ValueError": 595,
+      "ok": 95
+    },
+    "failures": [],
+    "flags": {
+      "idle_stop": 520
+    },
+    "idle": {
+      "deferred": 102,
+      "unknown_progress": 266,
+      "unknown_submission": 152
+    },
+    "incomplete": 300,
+    "missing": {
+      "exit/stop/1": 300
+    }
+  },
+  "baseline": {
+    "cases": 4581,
+    "checks": {
+      "auto_replay": 503,
+      "early_tail": 516,
+      "foreign_restore": 432,
+      "foreign_stop": 626,
+      "idle_stop": 626,
+      "late_success": 667,
+      "lost_result": 21,
+      "masked": 1820,
+      "open_client": 3508,
+      "overlap": 82,
+      "peer_cancelled": 280,
+      "residue_no_note": 1766,
+      "restore_after_stop": 39,
+      "rethrow": 33,
+      "silent_pad": 1454,
+      "silent_queue": 1454,
+      "stale_handle": 25,
+      "stale_merge": 286,
+      "unsafe_retry": 16
+    },
+    "comparable": 3693,
+    "exits": {
+      "InputBusyError": 20,
+      "InputExecutionError": 75,
+      "InputReleaseError": 134,
+      "InputUnavailableError": 55,
+      "IotaError": 197,
+      "KeyboardInterrupt": 287,
+      "NotSent": 275,
+      "ObservationError": 85,
+      "RuntimeError": 5,
+      "TransportError": 397,
+      "ValueError": 709,
+      "ok": 1454
+    },
+    "failures": [],
+    "flags": {
+      "idle_stop": 82
+    },
+    "idle": {
+      "history": 6,
+      "unknown_submission": 76
+    },
+    "incomplete": 888,
+    "missing": {
+      "exit/status/1": 645,
+      "exit/stop/1": 243
+    }
+  },
+  "delays": {
+    "0": {
+      "idle": 0,
+      "stop": 29,
+      "stuck": 5
+    },
+    "1": {
+      "idle": 0,
+      "stop": 29,
+      "stuck": 5
+    },
+    "1000": {
+      "idle": 0,
+      "stop": 25,
+      "stuck": 5
+    },
+    "10000": {
+      "idle": 0,
+      "stop": 25,
+      "stuck": 5
+    },
+    "499": {
+      "idle": 0,
+      "stop": 29,
+      "stuck": 5
+    },
+    "500": {
+      "idle": 4,
+      "stop": 33,
+      "stuck": 9
+    },
+    "600": {
+      "idle": 4,
+      "stop": 33,
+      "stuck": 9
+    },
+    "999": {
+      "idle": 4,
+      "stop": 33,
+      "stuck": 9
+    }
+  }
+}
