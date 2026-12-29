@@ -2,6 +2,7 @@
 
 import os
 import platform
+import shutil
 import signal
 import socket
 import subprocess
@@ -17,11 +18,21 @@ from iota_macro import Game, Timeline, ms, now, s
 pytestmark = pytest.mark.skipif(sys.platform != "win32", reason="requires Windows QPC and iota.exe")
 
 
+def _resolve_iota_exe() -> Path:
+    configured = os.environ.get("IOTA_EXE", "").strip()
+    if configured:
+        return Path(configured).resolve(strict=True)
+    discovered = shutil.which("iota")
+    if discovered:
+        return Path(discovered).resolve(strict=True)
+    pytest.fail("Set IOTA_EXE or add iota to PATH to run Windows E2E tests.")
+
+
 @pytest.fixture(scope="module")
 def iota_port(tmp_path_factory):
     if sys.platform != "win32":
         pytest.skip("Windows only")
-    exe = Path(os.environ["IOTA_EXE"]).resolve(strict=True)
+    exe = _resolve_iota_exe()
     root = tmp_path_factory.mktemp("iota")
     config = root / "mock.toml"
     with socket.socket() as sock:
