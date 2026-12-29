@@ -4,9 +4,9 @@
 
 同一PCで起動しているIOTAに対し、Pythonからコントローラー入力と静止画の取得を行う。マクロは通常のPython関数で書ける。エントリーポイント、継承、デコレーターの指定は不要。
 
-**動作前提**　入力には [Project_Iota #13](https://github.com/niart120/Project_Iota/issues/13) の起動IDによる条件付き実行と受付IDの返却が必要。SDKはこの契約を前提とし、バージョン判定や旧仕様への切り替えは行わない。入力ライフサイクルの改修はSDKに反映済み。Windowsでの動作確認は未実施。
+**動作前提**　入力機能には、起動IDの照合と受付IDの返却に対応したIOTA HTTP API v1が必要。SDKはこの契約を前提とし、バージョン判定や旧仕様への切り替えは行わない。
 
-**読み方**　**暫定** はv0.1.0で採用した変更の可能性がある挙動を示す。検証状況は[実装計画](implementation-plan.md)を参照。
+**読み方**　**暫定** はv0.1.0で採用した変更の可能性がある挙動を示す。
 
 ## 1. 最初のマクロ
 
@@ -70,7 +70,7 @@ def now() -> Timestamp: ...
 - `Duration ± Duration`、数値との乗算、数値による除算は `Duration`。時間の長さ同士の除算は `float`。
 - `Timestamp ± Duration` は `Timestamp`。`Timestamp - Timestamp` は `Duration`。同じ型同士の比較を許可し、時刻同士の加算、裸の数値と時刻の加減算、異種の大小比較は拒否する。
 - **暫定**　マイクロ秒未満の端数は最も近い整数に丸め、ちょうど中間なら偶数側に寄せる。丸め後に各APIの範囲を検査する。
-- `now()` はIOTAへの接続不要。WindowsのQPCと同じ時間軸を利用し、プロセス間で `.us` を受け渡せるようにする。日時・UNIX時刻には使えない。実装は `time.perf_counter_ns() // 1_000`。対応するWindows／CPythonでIOTAの `/clock` と照合する必要がある。
+- `now()` はIOTAへの接続不要。WindowsのQPCと同じ時間軸を利用し、プロセス間で `.us` を受け渡せるようにする。日時・UNIX時刻には使えない。実装は `time.perf_counter_ns() // 1_000`（Windows E2EテストでIOTAの `/clock` との整合性を検証する）。
 
 ```python
 a = game.press("A", duration=ms(80))

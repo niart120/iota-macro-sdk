@@ -2,7 +2,7 @@
 
 **Phase Aと同じ探索規則で4,079件を実行し、3,869件は検出なし、210件は事後的に不要だった全停止に該当した。** 指定したHTTP通信に到達しなかったケースは0件。終了処理への障害注入範囲を広げると、同一起動内の他者予約を巻き込む経路も確認できた。
 
-[探索器](../analysis/lifecycle/explore.py)は[旧Phase A](history/phase-a.md)の操作列の生成規則を使い、改修後の実SDKをHTTPモックと仮想時計上で実行する。最初に無障害で観測したHTTP要求を単一障害の候補にする。次に単一障害で実際に通った後続の終了処理から二重障害の注入位置を選ぶ。以前のトレースは[事後照合](../analysis/lifecycle/audit.py)でのみ読み込む。SDK本体は変更していない。
+[探索器](../../analysis/lifecycle/explore.py)は[旧Phase A](phase-a.md)の操作列の生成規則を使い、改修後の実SDKをHTTPモックと仮想時計上で実行する。最初に無障害で観測したHTTP要求を単一障害の候補にする。次に単一障害で実際に通った後続の終了処理から二重障害の注入位置を選ぶ。以前のトレースは[事後照合](../../analysis/lifecycle/audit.py)でのみ読み込む。SDK本体は変更していない。
 
 ## 前回の1,188件をどう扱ったか
 
@@ -27,7 +27,7 @@
 
 ### 到達した通信と障害の効果
 
-通信に到達しても、先行する切断・取消などで意図した障害が独立に作用しない場合がある。[監査集計](../analysis/lifecycle/current-audit.json)ではこの可能性を分けて数えた。Phase A相当では指定した予約命令の時刻より先に停止・取消などが起きた26件を除くと4,053件で、検出は同じ210件だった。
+通信に到達しても、先行する切断・取消などで意図した障害が独立に作用しない場合がある。[監査集計](../../analysis/lifecycle/current-audit.json)ではこの可能性を分けて数えた。Phase A相当では指定した予約命令の時刻より先に停止・取消などが起きた26件を除くと4,053件で、検出は同じ210件だった。
 
 全探索では起動ID不一致による先行拒否390件、成功応答がなく遅延・ID異常を適用できない297件、先行する継続不通288件、指定した命令の障害を確認できない127件の計1,102件を保守的に除外した。残り30,826件のうち全停止の検出は8,692件、他者予約の取消は同じ2,248件。これは既知の干渉を除外する検査で、すべての障害の因果効果の証明ではない。
 
@@ -69,4 +69,4 @@ diff -u analysis/lifecycle/current-summary.json dist/phase-a-current/summary.jso
 diff -u analysis/lifecycle/current-audit.json dist/phase-a-current/audit.json
 ```
 
-[探索集計](../analysis/lifecycle/current-summary.json)の `A`、`D`、`cleanup` は重複を含む各群、`unique` は重複排除後の合計。出力先 `dist/phase-a-current/` の `index.csv` はケース一覧、`traces.jsonl.gz` は操作・通信・機器状態の詳細。個別の操作列と `faults` は `analysis.lifecycle.replay.replay(plan, faults)` で再実行できる。
+[探索集計](../../analysis/lifecycle/current-summary.json)の `A`、`D`、`cleanup` は重複を含む各群、`unique` は重複排除後の合計。出力先 `dist/phase-a-current/` の `index.csv` はケース一覧、`traces.jsonl.gz` は操作・通信・機器状態の詳細。個別の操作列と `faults` は `analysis.lifecycle.replay.replay(plan, faults)` で再実行できる。

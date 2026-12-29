@@ -1,6 +1,6 @@
 # Python Macro SDK アーキテクチャとパッケージ構成 v0.1
 
-`iota_macro`は単一のPythonパッケージ。以下はv0.1.0の設計を示す。入力ライフサイクルにはPhase Cの案B＋P2とPhase Dの2点の補足を採用した。SDKへの反映後に[HTTPモックで再検証](lifecycle-verification.md)した。シグネチャ、利用例、例外の契約は[公開API仕様](public-api.md)を参照する。同仕様で「暫定」とした事項は本書でも暫定とする。
+`iota_macro` は単一のPythonパッケージ。以下はv0.1.0の設計を示す。シグネチャ、利用例、例外の契約は[公開API仕様](public-api.md)を参照する。同仕様で「暫定」とした事項は本書でも暫定とする。
 
 ## 1. 設計の中心
 
@@ -47,8 +47,8 @@ iota-macro/
 ├── docs/
 │   ├── public-api.md
 │   ├── architecture.md
-│   ├── implementation-plan.md
-│   └── development.md
+│   ├── development.md
+│   └── history/
 ├── scripts/
 │   ├── check_wheel.py
 │   └── generate_models.py
@@ -172,7 +172,7 @@ Operationで次の事実を独立に扱う。停止・起動変更・Game終了�
 
 ### 完了判定と時間
 
-`now()` はHTTP通信を行わず、同一PCのQPCに対応するローカル時計を使う。[Windows版CPython 3.12](https://github.com/python/cpython/blob/v3.12.14/Python/pytime.c) では `monotonic_ns()` がGetTickCount64、`perf_counter_ns()` が[IOTA](https://github.com/niart120/Project_Iota/blob/fd53a832ebe204074d1cfcad776ea1b8bed38e2a/src/clock.rs) と同じQPCを読む。SDKで使う `time.perf_counter_ns() // 1_000` とIOTAの `/clock` が同じ時間軸にあることをWindowsで検証する。
+`now()` はHTTP通信を行わず、同一PCのQPCに対応するローカル時計を使う。Windows版CPython 3.12では `monotonic_ns()` がGetTickCount64、`perf_counter_ns()` がIOTAと同じQPCを読む。SDKで使う `time.perf_counter_ns() // 1_000` とIOTAの `/clock` が同じ時間軸にあることはWindows E2Eテストで検証する。
 
 正常完了には入力命令の成功と `start_at + duration` への到達の両方が必要になる。例えば100msの押下と末尾900msの待機では、復元が成功しても開始から1秒経つまでSDK上は実行中となる。
 
@@ -233,7 +233,7 @@ NumPyへの変換は映像処理側で行う。初期版では音声取得と連
 
 ### 実行時の境界
 
-[Project_Iota #13](https://github.com/niart120/Project_Iota/issues/13) の改修済みAPIを前提とする。SDKは対応バージョン範囲を設けず、初期化時や再起動時の機能判定も行わない。
+起動IDの照合と受付IDの返却を備えたIOTA HTTP API v1を前提とする。SDKは対応バージョン範囲を設けず、初期化時や再起動時の機能判定も行わない。
 
 `_iota/client.py` は `httpx.Client` を利用する手書きの内部クライアント。接続先は `http://127.0.0.1:{port}/api/v1/`、既定ポートは10740。初期版で実行時に使うのは次の7操作で、いずれもPOSTである。
 
