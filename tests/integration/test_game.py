@@ -1,7 +1,7 @@
 import httpx
 import pytest
 
-from iota_macro import Game, IotaError, TransportError
+from iota_macro import Game, IotaError, TransportError, VideoFormat
 
 
 def test_status(server):
@@ -21,6 +21,43 @@ def test_status(server):
     assert game.closed and server.client.is_closed
     with pytest.raises(RuntimeError):
         game.status()
+
+
+@pytest.mark.parametrize("field", ["os", "arch"])
+def test_status_requires_platform(server, field):
+    del server.status[field]
+    with pytest.raises(TransportError, match="Invalid Status"):
+        Game()
+
+
+def test_video_status_validates_stream_settings_before_conversion(server):
+    fmt = {
+        "width": 320,
+        "height": 240,
+        "fps": 60.0,
+        "pixel_format": "bgr24",
+        "generation": "g",
+    }
+    server.status["video"].update(device="mock", status="connected", format=fmt)
+    expected = VideoFormat(320, 240, 60.0, "bgr24", "g")
+    with pytest.raises(TransportError, match="Invalid Status"):
+        Game()
+
+    fmt.update(codec="h265", bitrate_bps=8_000_000)
+    with Game() as game:
+        assert game.status().video.format == expected
+
+
+def test_linux_input_target(server):
+    server.status.update(os="linux", arch="aarch64")
+    server.status["input"]["target"] = {
+        "protocol": "ch552",
+        "port": "/dev/ttyUSB0",
+        "baud_rate": 9600,
+    }
+    with Game() as game:
+        target = game.status().input.target
+        assert target is not None and target.port == "/dev/ttyUSB0"
 
 
 def test_no_devices(server):

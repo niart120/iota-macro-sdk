@@ -233,7 +233,9 @@ NumPyへの変換は映像処理側で行う。初期版では音声取得と連
 
 ### 実行時の境界
 
-起動IDの照合と受付IDの返却を備えたIOTA HTTP API v1を前提とする。SDKは対応バージョン範囲を設けず、初期化時や再起動時の機能判定も行わない。
+通信モデルは IOTA 1.3.0 の HTTP API 2.0.0 を基準とする。URL の接頭辞は `/api/v1/` のまま変わらない。バージョン番号による実行時の拒否は行わず、初期化時や再起動時の機能判定も行わない。
+
+`IotaClient.status()` は `status` 応答を生成した `wire.Status`（`_iota/_generated.py` の `Status`）で検証するため、`os`・`arch` や映像接続時の連続配信設定（`codec`・`bitrate_bps`）を含む応答形式を前提とする。公開型 `VideoFormat` には静止画取得に使う情報（`width`・`height`・`fps`・`pixel_format`・`generation`）だけを渡す。
 
 `_iota/client.py` は `httpx.Client` を利用する手書きの内部クライアント。接続先は `http://127.0.0.1:{port}/api/v1/`、既定ポートは10740。初期版で実行時に使うのは次の7操作で、いずれもPOSTである。
 

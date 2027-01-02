@@ -1,4 +1,5 @@
 {
+  "arch": "x86_64",
   "audio": {
     "device": null,
     "error": null,
@@ -67,8 +68,9 @@
     "default_max_height": 480,
     "default_max_width": 640
   },
+  "os": "windows",
   "recording_errors": {},
-  "version": "1.1.0",
+  "version": "1.3.0",
   "video": {
     "device": null,
     "error": null,

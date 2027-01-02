@@ -48,7 +48,7 @@ uv run examples/basic.py
 
 ## Windows E2E テスト
 
-Windows x64 上で実際の `iota.exe`（モック機器）を起動し、プロセス間通信・時計（QPC）・入力・画面取得を検証します。
+Windows x64 上で実際の `iota.exe`（1.3.0 以降のモック機器）を起動し、プロセス間通信・時計（QPC）・入力・画面取得を検証します。
 
 - `iota` に `PATH` が通っている環境では、そのまま実行できます。
 
@@ -60,17 +60,20 @@ uv run pytest tests/e2e -v
 
 ```powershell
 $env:IOTA_EXE = (Resolve-Path C:\iota\iota.exe).Path
+$env:IOTA_EXPECTED_VERSION = "1.3.0"
 uv run pytest tests/e2e -v --capture=tee-sys -o junit_logging=system-out --junitxml=windows-e2e.xml
 ```
 
+- `IOTA_EXPECTED_VERSION` を指定すると、起動した IOTA が `status` で返すバージョンと一致することを検証します（未指定または空のときはバージョン照合を省略します）。
 - 実行環境の分離
   - テストは一時ディレクトリにモック設定を作成し、空きポートで独立した IOTA プロセスを起動・終了します。
   - 既存の IOTA インスタンスや接続中の機器には影響しません。
 - 主な検証内容
   - ローカル時計（QPC）と `/clock` の整合性（20 サンプル、丸め誤差 1µs 以内）
+  - 1.3.0 以降の `status` が返す OS（`windows`）・CPU アーキテクチャ（`x86_64`）・連続配信の既定値（H.264、16 Mbps）と、公開 `VideoFormat`・RAW 静止画の寸法・接続世代
   - 押下後の画面取得、入力復元、予約実行、個別取消、全停止、起動 ID 不一致時の拒否
 - CI での実行
-  - GitHub Actions の手動ワークフロー `Windows IOTA mock`（`.github/workflows/windows-e2e.yml`）でも、ビルドした wheel に対して同じテストを実行できます。Windows 以外の環境ではスキップされるため、合格確認は Windows 上で行います。
+  - GitHub Actions の手動ワークフロー `Windows IOTA mock`（`.github/workflows/windows-e2e.yml`）は IOTA 1.3.0 と SDK の wheel をビルドし、`IOTA_EXPECTED_VERSION=1.3.0` を指定して検証します。Windows 以外の環境ではスキップされるため、合格確認は Windows 上で行います。
 
 ## 配布物（wheel）の検証
 

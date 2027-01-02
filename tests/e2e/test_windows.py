@@ -68,6 +68,11 @@ def iota_port(tmp_path_factory):
                     assert info["input"]["target"] == {"device": "mock"}
                     assert info["video"]["device"] == "mock"
                     print(platform.platform(), sys.version, "IOTA", info["version"])
+                    if expected := os.environ.get("IOTA_EXPECTED_VERSION"):
+                        assert info["version"] == expected
+                    assert info["os"] == "windows" and info["arch"] == "x86_64"
+                    fmt = info["video"]["format"]
+                    assert fmt["codec"] == "h264" and fmt["bitrate_bps"] == 16_000_000
                     yield port
                     return
                 time.sleep(0.1)
@@ -90,7 +95,9 @@ def test_clock(iota_port):
             begin = now().us
             response = client.post(f"http://127.0.0.1:{iota_port}/api/v1/clock", json={})
             end = now().us
-            tick = response.raise_for_status().json()["now_us"]
+            clock = response.raise_for_status().json()
+            assert clock["clock"] == "QPC"
+            tick = clock["now_us"]
             samples.append((begin, tick, end))
             assert begin - 1 <= tick <= end + 1
     print("QPC samples (local before, IOTA, local after), us", samples)
@@ -98,8 +105,12 @@ def test_clock(iota_port):
 
 def test_press_and_observe(iota_port):
     with Game(port=iota_port) as game:
+        fmt = game.status().video.format
+        assert fmt is not None and fmt.pixel_format == "bgr24"
+        assert (fmt.width, fmt.height) == (320, 240)
         result = game.press("A", duration=ms(80))
         frame = game.observe(after=result.released_at, timeout=s(1))
+        assert frame.generation == fmt.generation
         assert frame.captured_at > result.released_at
         assert frame.bgr.shape == (240, 320, 3)
         assert not frame.bgr.flags.writeable
