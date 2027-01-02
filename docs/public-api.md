@@ -1,10 +1,10 @@
 # Python Macro SDK 公開API仕様 v0.1
 
-パッケージ名 `iota_macro` ｜ 対象 [IOTA HTTP API v1](https://niart120.github.io/Project_Iota/openapi.json) ｜ 実装対象 v0.1.0
+パッケージ名 `iota_macro` ｜ 対象 IOTA 1.3.0 以上（[HTTP API 2.0.0](https://niart120.github.io/Project_Iota/openapi.json)） ｜ 実装対象 v0.1.0
 
 同一PCで起動しているIOTAに対し、Pythonからコントローラー入力と静止画の取得を行う。マクロは通常のPython関数で書ける。エントリーポイント、継承、デコレーターの指定は不要。
 
-**動作前提**　入力機能には、起動IDの照合と受付IDの返却に対応したIOTA HTTP API v1が必要。SDKはこの契約を前提とし、バージョン判定や旧仕様への切り替えは行わない。
+**動作前提**　同一PCで起動しているIOTA 1.3.0以上（HTTP API 2.0.0、URL接頭辞は `/api/v1/`）を前提とする。入力機能は起動IDの照合と受付IDの返却を用いる。SDKはこの契約を前提とし、バージョン番号での実行時拒否や旧仕様への切り替えは行わない。
 
 **読み方**　**暫定** はv0.1.0で採用した変更の可能性がある挙動を示す。
 

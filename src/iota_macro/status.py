@@ -113,15 +113,16 @@ def _convert(raw: wire.Status) -> GameStatus:
             tuple(args["touch"]) if args["touch"] else None,
         )
     target = InputTarget(**i.target.model_dump()) if i.target else None
+    fmt = v.format
+    video_format = (
+        VideoFormat(fmt.width, fmt.height, fmt.fps, fmt.pixel_format, fmt.generation)
+        if fmt
+        else None
+    )
     return GameStatus(
         raw.version,
         raw.instance_id,
         InputStatus(i.status.root, caps, state, target, i.pending_commands, i.error),
-        VideoStatus(
-            v.status.root,
-            v.device,
-            VideoFormat(**v.format.model_dump()) if v.format else None,
-            v.error,
-        ),
+        VideoStatus(v.status.root, v.device, video_format, v.error),
         Limits(l.max_commands, l.max_pending_commands, us(l.max_wait_us), l.history),
     )

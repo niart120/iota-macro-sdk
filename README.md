@@ -7,7 +7,7 @@
 ## 動作要件
 
 - Python 3.12 以上
-- 同一 PC 上で起動している [IOTA](https://github.com/niart120/Project_Iota)
+- 同一 PC 上で起動している [IOTA](https://github.com/niart120/Project_Iota) 1.3.0 以上
   - IOTA の起動とコントローラー・キャプチャ機器の接続は、事前に IOTA 側で行います。
   - 入力機器のみ、または映像機器のみが接続された状態でも、対応する機能を利用できます。
 
